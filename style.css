@@ -1,0 +1,28 @@
+body{
+    margin:0;
+}
+header img{
+    height: 250px;
+}
+nav a{
+    text-decoration: none;
+    color:rgb(161, 138, 243);
+    font-size: 16px;
+    padding: 5px 15px;
+    font-family: Audiowide;
+    border-radius: 100px;
+    background-color: rgba(253, 251, 251, 0.603);
+    &:hover{
+        color:rgb(192, 180, 243);
+        background-color:  rgba(245, 250, 252, 0.952);
+
+    }
+}
+header{
+    text-align: center;
+    box-shadow: 0px 0px 5px;
+    background-color:#9fe1fc
+}
+nav{
+    padding: 10px;
+}
